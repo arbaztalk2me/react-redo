@@ -1,20 +1,21 @@
-#React
+# React
 
-#Parcel
--Dev Build
--Local Server
--HMR- Hot Module Replacement
--File watching alog - (written CPP)
--Caching - Faster Builds
--Image Optimization
--Minification
--Bundling
--Compressing
--Consisten Hashing
--Code splitting
--Diffrential Bundling - support older browser
--Diagnostic
--Error Handling
--Https
--Tree Shaking - removed unused code
--Different dev and prod bundles.
+## Parcel
+
+- Development builds
+- Local development server
+- Hot Module Replacement (HMR)
+- File-watching algorithm written in C++
+- Caching for faster builds
+- Image optimization
+- Minification
+- Bundling
+- Compression
+- Consistent hashing
+- Code splitting
+- Differential bundling for older browsers
+- Diagnostics
+- Error handling
+- HTTPS
+- Tree shaking to remove unused code
+- Separate development and production bundles
