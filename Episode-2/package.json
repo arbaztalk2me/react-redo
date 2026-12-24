@@ -1,0 +1,34 @@
+{
+  "name": "learn-react",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/arbaztalk2me/react-redo#readme",
+  "bugs": {
+    "url": "https://github.com/arbaztalk2me/react-redo/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arbaztalk2me/react-redo.git"
+  },
+  "license": "ISC",
+  "author": "arbaz",
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "overrides": {
+    "@mischnic/json-sourcemap": {
+      "@lezer/lr": "1.4.13"
+    }
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "browserslist": [
+    "last 2 version"
+  ]
+}
