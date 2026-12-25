@@ -1,0 +1,23 @@
+{
+  "name": "learn-react",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "arbaz",
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest",
+    "start": "parcel index.html",
+    "build": "parcel build index.html"
+  },
+  "dependencies": {
+    "parcel": "^2.16.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "overrides": {
+  "@mischnic/json-sourcemap": {
+    "@lezer/lr": "1.4.13"
+  }
+}
+}
